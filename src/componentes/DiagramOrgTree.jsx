@@ -31,6 +31,9 @@ import CV_DC1 from '../imgOrganigrama/CV_DC1.png';
 import LICITACIONES1 from '../imgOrganigrama/LICITACIONES1.jpg';
 import DCOMERCIAL1 from '../imgOrganigrama/DCOMERCIAL1.png';
 import CV_PMO1 from '../imgOrganigrama/CV_PMO1.jpg';
+import CV_INST1 from '../imgOrganigrama/CV_INST1.jpg';
+import CV_INST2 from '../imgOrganigrama/CV_INST2.png';
+import CV_INST3 from '../imgOrganigrama/CV_INST3.png';
 import UserProfileCard from '../components/UserProfileCard';
 
 const PMO_GREEN = '#2E7D32';
@@ -45,6 +48,7 @@ const AREA_EXPERIENCIA = '#d79b40';
 const AREA_IA = '#3591b9';
 const AREA_INFRA = '#2ebbc0';
 const AREA_SAP = '#3900ab';
+const AREA_INSTALACIONES = '#795548';
 
 const DiagramOrgTree = ({ xy: _xy, min }) => {
     const navigate = useNavigate();
@@ -297,6 +301,19 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
 
                                 <div className="holding-org__cti-cell">
                                     <div className="holding-org__headed-slice holding-org__headed-slice--cards-cols-2">
+                                        <div className="childrens-label-title holding-org__cti-cell-title" style={{ backgroundColor: AREA_INSTALACIONES, textAlign: 'center', boxSizing: 'border-box' }}>
+                                            Instalaciones
+                                        </div>
+                                        <div className="org-tree-exec-cards-grid holding-org__cti-card-grid">
+                                            <UserProfileCard color={AREA_INSTALACIONES} name=" Daniel Rubén Rojas Rodríguez" puesto="Técnico de Instalaciones" urlPhoto={CV_INST1} onClickCV={() => handleDetails(33)} onClickProfile={() => handleDetails(33, 'CV_INST1.jpg')} min={min} />
+                                            <UserProfileCard color={AREA_INSTALACIONES} name="Miguel Rojo Meneses" puesto="Técnico de Instalaciones" urlPhoto={CV_INST2} onClickCV={() => handleDetails(34)} onClickProfile={() => handleDetails(34, 'CV_INST2.png')} min={min} />
+                                            <UserProfileCard color={AREA_INSTALACIONES} name="Luis Fernando Serrano Olmos" puesto="Técnico de Instalaciones" urlPhoto={CV_INST3} onClickCV={() => handleDetails(35)} onClickProfile={() => handleDetails(35, 'CV_INST3.png')} min={min} />
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div className="holding-org__cti-cell">
+                                    <div className="holding-org__headed-slice holding-org__headed-slice--cards-cols-2">
                                         <div className="childrens-label-title holding-org__cti-cell-title" style={{ backgroundColor: AREA_COMERCIAL, textAlign: 'center', boxSizing: 'border-box' }}>
                                             Dirección comercial
                                         </div>
@@ -320,6 +337,7 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
                                 </div>
                             </div>
                         </div>
+    
                     </div>
                 </section>
                     </div>
