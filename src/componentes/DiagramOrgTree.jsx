@@ -20,7 +20,6 @@ import IA2 from '../imgOrganigrama/IA2.png';
 import infra1 from '../imgOrganigrama/infra1.png';
 import curso1 from '../imgOrganigrama/curso1.png';
 import ITS1 from '../imgOrganigrama/ITS1.png';
-import ITS2 from '../imgOrganigrama/ITS2.png';
 import MESA1M from '../imgOrganigrama/MESA1M.jpg';
 import MESA2 from '../imgOrganigrama/MESA2.jpg';
 import MESA3 from '../imgOrganigrama/MESA3.jpg';
@@ -31,6 +30,7 @@ import CV_DC1 from '../imgOrganigrama/CV_DC1.png';
 import LICITACIONES1 from '../imgOrganigrama/LICITACIONES1.jpg';
 import DCOMERCIAL1 from '../imgOrganigrama/DCOMERCIAL1.png';
 import CV_PMO1 from '../imgOrganigrama/CV_PMO1.jpg';
+import CV_PMO4 from '../imgOrganigrama/CV_PMO4.jpg';
 import CV_INST1 from '../imgOrganigrama/CV_INST1.jpg';
 import CV_INST2 from '../imgOrganigrama/CV_INST2.png';
 import CV_INST3 from '../imgOrganigrama/CV_INST3.png';
@@ -105,11 +105,11 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
                             className="org-tree-panel org-tree-panel--pmo flex flex-col gap-1 holding-org__panel-inner"
                             style={{ alignItems: 'center', boxSizing: 'border-box', padding: '4px 10px 8px' }}
                         >
-                            <div className="holding-org__headed-slice holding-org__headed-slice--cards-cols-3">
+                            <div className="holding-org__headed-slice holding-org__headed-slice--cards-cols-4">
                                 <div className="childrens-label-title holding-org__title-pmo" style={{ backgroundColor: PMO_GREEN, textAlign: 'center', boxSizing: 'border-box' }}>
                                     PMO — Control y supervisión de proyectos
                                 </div>
-                                <div className="org-tree-exec-cards-grid holding-org__pmo-grid-3">
+                                <div className="org-tree-exec-cards-grid holding-org__pmo-grid-4">
                                 <UserProfileCard
                                     color={PMO_GREEN_CARD}
                                     name="Osiris Ricardo Torres"
@@ -135,6 +135,15 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
                                     urlPhoto={calidad1}
                                     onClickCV={() => handleDetails(5)}
                                     onClickProfile={() => handleDetails(5, 'CALIDAD1.png')}
+                                    min={min}
+                                />
+                                <UserProfileCard
+                                    color={PMO_GREEN_CARD}
+                                    name="Ivan Kunz Von Der Rosen Millán"
+                                    puesto="Diseñador grafico"
+                                    urlPhoto={CV_PMO4}
+                                    onClickCV={() => handleDetails(36)}
+                                    onClickProfile={() => handleDetails(36, 'CV_PMO4.jpg')}
                                     min={min}
                                 />
                                 </div>
@@ -257,7 +266,6 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
                                             <UserProfileCard color={AREA_OPERACION} name="Julio César Castillo Z." puesto="Dirección de Operaciones" urlPhoto={ITS1} onClickCV={() => handleDetails(20)} onClickProfile={() => handleDetails(20, 'ITS1.png')} min={min} />
                                             <UserProfileCard color={AREA_OPERACION} name="Jorge Luis Olmos" puesto="Soporte en sitio" urlPhoto={SOPORTE} onClickCV={() => handleDetails(30)} onClickProfile={() => handleDetails(30, 'SOPORTE.jpg')} min={min} />
                                             <UserProfileCard color={AREA_OPERACION} name="Luis Alberto Ruiz Aguilar" puesto="Capacitación" urlPhoto={curso1} onClickCV={() => handleDetails(18)} onClickProfile={() => handleDetails(18, 'curso1.png')} min={min} />
-                                            <UserProfileCard color={AREA_OPERACION} name="Víctor Ricardo Mojica" puesto="ITS / Peaje" urlPhoto={ITS2} onClickCV={() => handleDetails(19)} onClickProfile={() => handleDetails(19, 'ITS2.png')} min={min} />
                                         </div>
                                     </div>
                                 </div>

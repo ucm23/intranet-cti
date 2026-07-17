@@ -1156,5 +1156,71 @@
     "url": "CV_LFSO.pdf",
     "position": "",
     "post": "Instalaciones"
+  },
+  {
+    "id": 36,
+    "name": "Ivan Kunz Von Der Rosen Millán",
+    "email": "ivankm18@gmail.com",
+    "phone": "777 844 8491",
+    "address": "",
+    "competencies": [
+      "Implementación de estrategias de marketing digital.",
+      "Implementación de administración y gestión de redes sociales.",
+      "Implementación de branding e identidad visual.",
+      "Implementación de producción audiovisual, fotografía y videografía.",
+      "Implementación de edición profesional de fotografía y video.",
+      "Implementación de diseño de campañas digitales y generación de contenido.",
+      "Implementación de modelado y renderizado 3D.",
+      "Implementación de atención y seguimiento a clientes.",
+      "Implementación de cobertura y documentación de eventos.",
+      "Implementación de trabajo colaborativo, liderazgo y comunicación efectiva."
+    ],
+    "profile": [
+      "Diseñador grafico",
+      "Profesional multidisciplinario especializado en marketing digital, administración de redes sociales, fotografía profesional, producción audiovisual y modelado 3D."
+    ],
+    "training": [
+      "Licenciatura en Mercadotecnia Digital (Actualmente cursando)",
+      "CNCI",
+      "Bachillerato",
+      "UNINTER"
+    ],
+    "education": [
+      "Community Management.",
+      "Gestión de Redes Sociales.",
+      "Branding.",
+      "Copywriting.",
+      "Estrategias de Marketing Digital.",
+      "Planeación de Contenido.",
+      "Fotografía Profesional.",
+      "Videografía.",
+      "Storytelling.",
+      "Edición Profesional de Fotografía.",
+      "Edición Profesional de Video.",
+      "Modelado 3D.",
+      "Renderizado Arquitectónico.",
+      "Blender.",
+      "AutoCAD.",
+      "Adobe Photoshop.",
+      "Adobe Lightroom.",
+      "Adobe Premiere Pro.",
+      "Adobe Illustrator.",
+      "Canva.",
+      "CapCut.",
+      "Meta Business Suite.",
+      "Google Workspace."
+    ],
+    "experience": [
+      "Implementación de estrategias de marketing digital y administración de redes sociales.",
+      "Implementación de producción audiovisual para campañas comerciales, deportivas y corporativas.",
+      "Implementación de fotografía profesional, edición de imagen y video.",
+      "Implementación de branding, identidad visual y desarrollo de campañas digitales.",
+      "Implementación de gestión de comunidades digitales y atención a clientes.",
+      "Implementación de cobertura de eventos deportivos y sociales.",
+      "Implementación de producción de contenido para organizaciones deportivas y coordinación de campañas de comunicación."
+    ],
+    "url": "",
+    "position": "",
+    "post": "Diseñador grafico" 
   }
 ]

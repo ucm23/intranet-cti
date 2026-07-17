@@ -64,6 +64,7 @@ const CV_PERSON_DEPARTMENT = {
     30: 'its',
     31: 'pmo',
     32: 'pmo',
+    36: 'pmo',
     33: 'instalaciones',
     34: 'instalaciones',
     35: 'instalaciones',

@@ -7,8 +7,30 @@ import '../../styles/perfil.css';
 import { FaUser, FaBriefcase, FaGraduationCap, FaCertificate, FaPrint, FaMapMarkerAlt, FaPhone } from "react-icons/fa";
 import { MdAlternateEmail } from "react-icons/md";
 
+const organigramaImages = import.meta.glob('../../imgOrganigrama/*', {
+    eager: true,
+    import: 'default',
+});
+
+const resolveProfileImage = (nombreImagen) => {
+    if (!nombreImagen) return null;
+    const key = `../../imgOrganigrama/${nombreImagen}`;
+    if (organigramaImages[key]) return organigramaImages[key];
+
+    const lower = String(nombreImagen).toLowerCase();
+    const match = Object.entries(organigramaImages).find(([path]) => {
+        const file = path.split('/').pop()?.toLowerCase();
+        return file === lower
+            || file === `${lower}.jpg`
+            || file === `${lower}.png`
+            || file === `${lower}.jpeg`;
+    });
+    return match?.[1] || null;
+};
+
 const PerfilGral = () => {
     const { id, nombreImagen } = useParams();
+    const profileImageSrc = resolveProfileImage(nombreImagen);
 
     const [position, setPosition] = useState(null);
     const [loader, setLoader] = useState(false);
@@ -98,12 +120,10 @@ const PerfilGral = () => {
                             <div className="w-54 pr-4 sticky top-0" style={{ height: 500 }}>
                                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }} className="pb-3">
                                     <img
-                                        //src={require(`../../imgOrganigrama/${nombreImagen}`)}
-                                        src={new URL(`../../imgOrganigrama/${nombreImagen}`, import.meta.url).href}
-                                        alt="img"
+                                        src={profileImageSrc || undefined}
+                                        alt={position?.name || 'Perfil'}
                                         className="image-img-profile"
                                         style={{ height: 175, width: 175 }}
-                                    //style={{ borderRadius: '0%', cursor: 'pointer', width: '50%', height: '40%', objectFit: 'cover', marginLeft: '45px', marginTop: '10px' }}
                                     />
                                 </div>
                                 <button

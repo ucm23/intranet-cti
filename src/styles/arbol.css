@@ -163,7 +163,7 @@
   box-sizing: border-box;
 }
 
-.holding-org .org-tree-exec-cards-grid:not(.holding-org__pmo-grid-3):not(.holding-org__cti-card-grid) {
+.holding-org .org-tree-exec-cards-grid:not(.holding-org__pmo-grid-3):not(.holding-org__pmo-grid-4):not(.holding-org__cti-card-grid) {
   grid-template-columns: repeat(2, 186px) !important;
   justify-content: center !important;
   column-gap: 14px !important;
@@ -359,11 +359,19 @@
   row-gap: 14px !important;
 }
 
+.holding-org__pmo-grid-4 {
+  grid-template-columns: repeat(4, 186px) !important;
+  justify-content: center !important;
+  column-gap: 14px !important;
+  row-gap: 14px !important;
+}
+
 .org-tree-panel--finance .org-tree-finance-grid.holding-org__finance-grid-4 > * {
   min-width: 0;
 }
 
-.holding-org__pmo-grid-3 > * {
+.holding-org__pmo-grid-3 > *,
+.holding-org__pmo-grid-4 > * {
   min-width: 0;
 }
 
