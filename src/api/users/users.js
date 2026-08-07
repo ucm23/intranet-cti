@@ -71,20 +71,22 @@ export const dailtCheck = async ({ id }) => {
     }
 }
 
-export const get_daily_checks = async ({ user_id, page, pageSize}) => {
+export const get_daily_checks = async ({ user_id, page, pageSize, created_at_start, created_at_end }) => {
     let response = { status: false }
     try {
         let params = {
             user_id: user_id || null,
             page: page || null,
-            pageSize
+            pageSize,
+            created_at_start: created_at_start || null,
+            created_at_end: created_at_end || null,
         }
         const fetch = await Fetcher({
             method: 'GET',
             url: `/daily_checks`,
             params
         })
-        
+
         console.log("🚀 ~ dailtCheck ~ fetch:", fetch)
         if (fetch.status == 200) {
             response = { data: fetch?.data, status: true };
