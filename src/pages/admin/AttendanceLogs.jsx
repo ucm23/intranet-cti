@@ -37,6 +37,22 @@ const imageToBase64 = async (url) => {
     });
 };
 
+const formatTimeWithAmPm = (timestamp) => {
+    if (!timestamp) return null;
+
+    return moment(timestamp).format(
+        'hh:mm A'
+    );
+};
+
+const formatDate = (timestamp) => {
+    if (!timestamp) return null;
+
+    return moment(timestamp).format(
+        'DD-MM-YYYY'
+    );
+};
+
 const exportChecksToExcel = async ({ data = [], users = [], }) => {
     try {
         const workbook = new ExcelJS.Workbook();
@@ -171,7 +187,7 @@ const exportChecksToExcel = async ({ data = [], users = [], }) => {
             },
             {
                 key: 'user_agent',
-                width: 90,
+                width: 100,
             },
         ];
 
@@ -265,13 +281,10 @@ const exportChecksToExcel = async ({ data = [], users = [], }) => {
                 index + 1,
                 user?.first_name.trim() || 'Usuario no encontrado',
                 (user?.position?.toUpperCase() + ' | ' + user?.role?.toUpperCase()) || '—',
-                checkDate ? checkDate.toLocaleDateString('es-MX') : '',
-                checkTime ? checkTime.toLocaleTimeString('es-MX', {
-                    hour: '2-digit',
-                    minute: '2-digit',
-                    second: '2-digit',
-                })
-                    : '',
+                //checkDate ? checkDate.toLocaleDateString('es-MX') : '',
+                //checkTime ? checkTime.toLocaleTimeString('es-MX', {  hour: '2-digit', minute: '2-digit', second: '2-digit', })
+                formatDate(item?.check_time),
+                formatTimeWithAmPm(item?.check_time),
                 item?.latitude ?? '',
                 item?.longitude ?? '',
                 item?.accuracy ?? '',
@@ -451,8 +464,8 @@ const AttendanceLogs = () => {
         try {
             const response = await get_daily_checks({
                 user_id,
-                from: selectedFrom,
-                to: selectedTo,
+                //from: selectedFrom,
+                //to: selectedTo,
             });
 
             setChecksUser(
@@ -475,8 +488,8 @@ const AttendanceLogs = () => {
             const response = await get_daily_checks({
                 page: 1,
                 pageSize: totalRecords || pageSize,
-                from: selectedFrom,
-                to: selectedTo,
+                created_at_start: selectedFrom,
+                created_at_end: selectedTo,
             });
 
             await exportChecksToExcel({
@@ -561,22 +574,6 @@ const AttendanceLogs = () => {
     const getChecks = (id) => {
         return checks.find(
             check => check?.user_id === id
-        );
-    };
-
-    const formatTimeWithAmPm = (timestamp) => {
-        if (!timestamp) return null;
-
-        return moment(timestamp).format(
-            'hh:mm A'
-        );
-    };
-
-    const formatDate = (timestamp) => {
-        if (!timestamp) return null;
-
-        return moment(timestamp).format(
-            'DD-MM-YYYY'
         );
     };
 

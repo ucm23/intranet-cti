@@ -81,6 +81,7 @@ export const get_daily_checks = async ({ user_id, page, pageSize, created_at_sta
             created_at_start: created_at_start || null,
             created_at_end: created_at_end || null,
         }
+        console.log("🚀 ~ get_daily_checks ~ params:", params)
         const fetch = await Fetcher({
             method: 'GET',
             url: `/daily_checks`,
