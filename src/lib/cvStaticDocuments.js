@@ -9,6 +9,7 @@ const PUBLIC_CV_FILES = [
     'CV_JCZ.pdf', 'CV_NB.pdf', 'CV_AHSLEY.pdf', 'CV_SCM.pdf', 'CV_HJRT.pdf',
     'CV_JMBV.pdf', 'CV_JLOC.pdf',
     'CV_CAH.pdf', 'CV_ORT.pdf',
+    'CV_DR.pdf', 'CV_MRM.pdf', 'CV_LFSO.pdf',
 ];
 
 const publicCvByLower = new Map(
@@ -28,6 +29,7 @@ const DEPARTMENT_ALIASES = {
     comercial: ['comercial'],
     pmo: ['pmo', 'calidad', 'supervisión', 'supervision', 'control y supervisión'],
     juridico: ['jurídica', 'juridica', 'jurídico', 'juridico'],
+    instalaciones: ['instalaciones', 'instalación', 'instalacion'],
 };
 
 /** id de persona (cvs.json) → categoría de departamento */
@@ -62,6 +64,10 @@ const CV_PERSON_DEPARTMENT = {
     30: 'its',
     31: 'pmo',
     32: 'pmo',
+    36: 'pmo',
+    33: 'instalaciones',
+    34: 'instalaciones',
+    35: 'instalaciones',
 };
 
 const URL_FILE_ALIASES = {
@@ -73,8 +79,9 @@ const URL_FILE_ALIASES = {
 export const isCurriculosCtiProject = (project) =>
     /curricul/i.test(project?.name || '');
 
-/** Carpeta PMO solo en CURRICULOS CTI (no requiere API) */
+/** Carpetas virtuales solo en CURRICULOS CTI (no requieren API) */
 export const STATIC_PMO_DEPARTMENT_ID = 'static-dept-pmo';
+export const STATIC_INSTALACIONES_DEPARTMENT_ID = 'static-dept-instalaciones';
 
 const STATIC_ITEM_TIMESTAMP = '2025-04-22T15:07:00.000Z';
 
@@ -84,6 +91,16 @@ export const STATIC_PMO_DEPARTMENT = {
     color: '#2E7D32',
     isStaticDepartment: true,
     staticCategory: 'pmo',
+    created_at: STATIC_ITEM_TIMESTAMP,
+    updated_at: STATIC_ITEM_TIMESTAMP,
+};
+
+export const STATIC_INSTALACIONES_DEPARTMENT = {
+    id: STATIC_INSTALACIONES_DEPARTMENT_ID,
+    name: 'Instalaciones',
+    color: '#795548',
+    isStaticDepartment: true,
+    staticCategory: 'instalaciones',
     created_at: STATIC_ITEM_TIMESTAMP,
     updated_at: STATIC_ITEM_TIMESTAMP,
 };
@@ -173,11 +190,15 @@ export const getStaticCvDocumentsForDepartment = (departments, department) => {
 export const countStaticCvDocumentsForDepartment = (departments, department) =>
     getStaticCvDocumentsForDepartment(departments, department).length;
 
-/** PMO virtual si el proyecto no tiene ya un departamento PMO en API */
+/** Carpetas virtuales si el proyecto no tiene ya ese departamento en API */
 export const getVirtualCurriculosDepartments = (departments, selectedProject) => {
     const linked = departments.filter((d) => selectedProject?.departments_ids?.includes(d.id));
+    const virtual = [];
     const hasPmo = linked.some((d) => departmentMatchesCategory(d.name, 'pmo'));
-    return hasPmo ? [] : [STATIC_PMO_DEPARTMENT];
+    const hasInstalaciones = linked.some((d) => departmentMatchesCategory(d.name, 'instalaciones'));
+    if (!hasPmo) virtual.push(STATIC_PMO_DEPARTMENT);
+    if (!hasInstalaciones) virtual.push(STATIC_INSTALACIONES_DEPARTMENT);
+    return virtual;
 };
 
 export const getCurriculosDepartmentFolders = (departments, selectedProject) => {

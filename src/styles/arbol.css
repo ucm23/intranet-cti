@@ -163,7 +163,7 @@
   box-sizing: border-box;
 }
 
-.holding-org .org-tree-exec-cards-grid:not(.holding-org__pmo-grid-3):not(.holding-org__cti-card-grid) {
+.holding-org .org-tree-exec-cards-grid:not(.holding-org__pmo-grid-3):not(.holding-org__pmo-grid-4):not(.holding-org__cti-card-grid) {
   grid-template-columns: repeat(2, 186px) !important;
   justify-content: center !important;
   column-gap: 14px !important;
@@ -359,11 +359,19 @@
   row-gap: 14px !important;
 }
 
+.holding-org__pmo-grid-4 {
+  grid-template-columns: repeat(4, 186px) !important;
+  justify-content: center !important;
+  column-gap: 14px !important;
+  row-gap: 14px !important;
+}
+
 .org-tree-panel--finance .org-tree-finance-grid.holding-org__finance-grid-4 > * {
   min-width: 0;
 }
 
-.holding-org__pmo-grid-3 > * {
+.holding-org__pmo-grid-3 > *,
+.holding-org__pmo-grid-4 > * {
   min-width: 0;
 }
 
@@ -500,7 +508,7 @@
   --holding-org-card-gap: 14px;
   --holding-org-cti-col-w: calc(2 * var(--holding-org-card-w) + var(--holding-org-card-gap));
   --holding-org-cti-col-gap: 10px;
-  --holding-org-cti-cols: 7;
+  --holding-org-cti-cols: 8;
   --holding-org-cti-block-w: calc(
     (var(--holding-org-cti-cols) - 1) * var(--holding-org-cti-col-w) +
     var(--holding-org-card-w) +
@@ -662,12 +670,12 @@
   max-width: 96px !important;
 }
 
-/* CTI: bloque al ancho exacto de las 7 columnas (franja azul = Tecnología → SAP) */
+/* CTI: bloque al ancho exacto de las 8 columnas (franja azul = Tecnología → SAP) */
 .holding-org__cti-block {
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  width: max-content;
+  width: var(--holding-org-cti-block-w);
   max-width: 100%;
   margin-inline: auto;
   box-sizing: border-box;
@@ -689,7 +697,7 @@
   max-width: 100%;
 }
 
-/* CTI: 7 áreas en una fila */
+/* CTI: 8 áreas en una fila */
 .holding-org__cti-panel {
   gap: 8px;
 }
@@ -714,7 +722,7 @@
   grid-template-columns:
     repeat(4, var(--holding-org-cti-col-w))
     var(--holding-org-card-w)
-    repeat(2, var(--holding-org-cti-col-w));
+    repeat(3, var(--holding-org-cti-col-w));
   column-gap: var(--holding-org-cti-col-gap);
   justify-content: center;
 }
@@ -814,7 +822,7 @@
 
 .holding-org__corporate-band .holding-org__cti-block {
   align-self: center;
-  width: max-content;
+  width: var(--holding-org-cti-block-w);
   max-width: 100%;
 }
 
@@ -839,6 +847,7 @@
 
 .holding-org__cti-main-band {
   width: 100%;
+  min-width: 0;
   box-sizing: border-box;
 }
 
