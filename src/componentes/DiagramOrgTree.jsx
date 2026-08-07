@@ -13,7 +13,6 @@ import rh1 from '../imgOrganigrama/RH1.png';
 import MESA4 from '../imgOrganigrama/MESA4.jpeg';
 import juridico1 from '../imgOrganigrama/juridico1.png';
 import SAP1 from '../imgOrganigrama/SAP1.png';
-import SOPORTE from '../imgOrganigrama/SOPORTE.jpg';
 import SAP2 from '../imgOrganigrama/SAP2.png';
 import IA1 from '../imgOrganigrama/IA1.png';
 import IA2 from '../imgOrganigrama/IA2.png';
@@ -264,7 +263,6 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
                                         </div>
                                         <div className="org-tree-exec-cards-grid holding-org__cti-card-grid">
                                             <UserProfileCard color={AREA_OPERACION} name="Julio César Castillo Z." puesto="Dirección de Operaciones" urlPhoto={ITS1} onClickCV={() => handleDetails(20)} onClickProfile={() => handleDetails(20, 'ITS1.png')} min={min} />
-                                            <UserProfileCard color={AREA_OPERACION} name="Jorge Luis Olmos" puesto="Soporte en sitio" urlPhoto={SOPORTE} onClickCV={() => handleDetails(30)} onClickProfile={() => handleDetails(30, 'SOPORTE.jpg')} min={min} />
                                             <UserProfileCard color={AREA_OPERACION} name="Luis Alberto Ruiz Aguilar" puesto="Capacitación" urlPhoto={curso1} onClickCV={() => handleDetails(18)} onClickProfile={() => handleDetails(18, 'curso1.png')} min={min} />
                                         </div>
                                     </div>
