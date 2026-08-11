@@ -7,8 +7,8 @@ const PUBLIC_CV_FILES = [
     'CV_GLA.pdf', 'CV_HA.pdf', 'CV_JLR.pdf', 'CV_GSG.pdf', 'CV_FJM.pdf',
     'CV_ESG.pdf', 'CV_LMA.pdf', 'CV_LMB.pdf', 'CV_MJCC.pdf', 'CV_ML.pdf',
     'CV_JCZ.pdf', 'CV_NB.pdf', 'CV_AHSLEY.pdf', 'CV_SCM.pdf', 'CV_HJRT.pdf',
-    'CV_JMBV.pdf', 'CV_JLOC.pdf',
-    'CV_CAH.pdf', 'CV_ORT.pdf',
+    'CV_JMBV.pdf',
+    'CV_CAH.pdf', 'CV_ORT.pdf', 'CV_IK.pdf',
     'CV_DR.pdf', 'CV_MRM.pdf', 'CV_LFSO.pdf',
 ];
 
@@ -61,7 +61,6 @@ const CV_PERSON_DEPARTMENT = {
     27: 'comercial',
     28: 'comercial',
     29: 'mesa',
-    30: 'its',
     31: 'pmo',
     32: 'pmo',
     36: 'pmo',
@@ -72,7 +71,6 @@ const CV_PERSON_DEPARTMENT = {
 
 const URL_FILE_ALIASES = {
     'cv_ashley.pdf': 'CV_AHSLEY.pdf',
-    'cv_jlo.pdf': 'CV_JLOC.pdf',
     'cv_ptlaxcoapan.pdf': 'CV_PT.pdf',
 };
 
