@@ -12,7 +12,7 @@ const UserProfileCard = ({ color, name, puesto, urlPhoto, onClickCV, onClickProf
             {min && <>
                 <p className="text-xxs text-gray-700 text-left org-profile-card__puesto">{puesto}</p>
                 <div className='flex items-center justify-center'>
-                    <img src={urlPhoto} alt="image-img-profile" className="image-img-profile" />
+                    {urlPhoto ? <img src={urlPhoto} alt="image-img-profile" className="image-img-profile" /> : null}
                 </div>
                 <div className='flex flex-col gap-1 pt-3'>
                     <Button type='link'>

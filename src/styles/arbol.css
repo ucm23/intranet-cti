@@ -163,7 +163,7 @@
   box-sizing: border-box;
 }
 
-.holding-org .org-tree-exec-cards-grid:not(.holding-org__pmo-grid-3):not(.holding-org__pmo-grid-4):not(.holding-org__cti-card-grid) {
+.holding-org .org-tree-exec-cards-grid:not(.holding-org__pmo-grid-3):not(.holding-org__pmo-grid-4):not(.holding-org__pmo-grid-7):not(.holding-org__cti-card-grid) {
   grid-template-columns: repeat(2, 186px) !important;
   justify-content: center !important;
   column-gap: 14px !important;
@@ -366,12 +366,20 @@
   row-gap: 14px !important;
 }
 
+.holding-org__pmo-grid-7 {
+  grid-template-columns: repeat(7, 186px) !important;
+  justify-content: center !important;
+  column-gap: 14px !important;
+  row-gap: 14px !important;
+}
+
 .org-tree-panel--finance .org-tree-finance-grid.holding-org__finance-grid-4 > * {
   min-width: 0;
 }
 
 .holding-org__pmo-grid-3 > *,
-.holding-org__pmo-grid-4 > * {
+.holding-org__pmo-grid-4 > *,
+.holding-org__pmo-grid-7 > * {
   min-width: 0;
 }
 
@@ -546,6 +554,10 @@
 
 .holding-org__headed-slice--cards-cols-4 {
   width: calc(4 * var(--holding-org-card-w) + 3 * var(--holding-org-card-gap));
+}
+
+.holding-org__headed-slice--cards-cols-7 {
+  width: calc(7 * var(--holding-org-card-w) + 6 * var(--holding-org-card-gap));
 }
 
 .holding-org__headed-slice--dg-row {
@@ -986,8 +998,10 @@
 }
 
 .holding-org .org-tree-panel--pmo {
-  min-width: 0 !important;
-  max-width: 100%;
+  min-width: calc(7 * var(--holding-org-card-w) + 6 * var(--holding-org-card-gap)) !important;
+  max-width: none;
+  overflow-x: visible;
+  overflow-y: visible;
 }
 
 /* Cuatro columnas dentro del ancho del panel, sin barra horizontal propia */

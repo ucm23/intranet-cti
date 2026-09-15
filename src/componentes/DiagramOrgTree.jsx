@@ -30,6 +30,8 @@ import LICITACIONES1 from '../imgOrganigrama/LICITACIONES1.jpg';
 import DCOMERCIAL1 from '../imgOrganigrama/DCOMERCIAL1.png';
 import CV_PMO1 from '../imgOrganigrama/CV_PMO1.jpg';
 import CV_PMO4 from '../imgOrganigrama/CV_PMO4.jpg';
+import CV_PDM from '../imgOrganigrama/CV_PDM.png';
+import CV_LAA from '../imgOrganigrama/CV_LAA.png';
 import CV_INST1 from '../imgOrganigrama/CV_INST1.jpg';
 import CV_INST2 from '../imgOrganigrama/CV_INST2.png';
 import CV_INST3 from '../imgOrganigrama/CV_INST3.png';
@@ -104,11 +106,11 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
                             className="org-tree-panel org-tree-panel--pmo flex flex-col gap-1 holding-org__panel-inner"
                             style={{ alignItems: 'center', boxSizing: 'border-box', padding: '4px 10px 8px' }}
                         >
-                            <div className="holding-org__headed-slice holding-org__headed-slice--cards-cols-4">
+                            <div className="holding-org__headed-slice holding-org__headed-slice--cards-cols-7">
                                 <div className="childrens-label-title holding-org__title-pmo" style={{ backgroundColor: PMO_GREEN, textAlign: 'center', boxSizing: 'border-box' }}>
                                     PMO — Control y supervisión de proyectos
                                 </div>
-                                <div className="org-tree-exec-cards-grid holding-org__pmo-grid-4">
+                                <div className="org-tree-exec-cards-grid holding-org__pmo-grid-7">
                                 <UserProfileCard
                                     color={PMO_GREEN_CARD}
                                     name="Osiris Ricardo Torres"
@@ -143,6 +145,32 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
                                     urlPhoto={CV_PMO4}
                                     onClickCV={() => handleDetails(36)}
                                     onClickProfile={() => handleDetails(36, 'CV_PMO4.jpg')}
+                                    min={min}
+                                />
+                                <UserProfileCard
+                                    color={PMO_GREEN_CARD}
+                                    name="Paulina Dosta Martinez"
+                                    puesto="PMO"
+                                    urlPhoto={CV_PDM}
+                                    onClickCV={() => handleDetails(37)}
+                                    onClickProfile={() => handleDetails(37, 'CV_PDM.png')}
+                                    min={min}
+                                />
+                                <UserProfileCard
+                                    color={PMO_GREEN_CARD}
+                                    name="Arturo Jaime Valdez"
+                                    puesto="PMO"
+                                    onClickCV={() => handleDetails(38)}
+                                    onClickProfile={() => handleDetails(38, 'sin-foto')}
+                                    min={min}
+                                />
+                                <UserProfileCard
+                                    color={PMO_GREEN_CARD}
+                                    name="Lorenzo Achotla Antúnez"
+                                    puesto="PMO"
+                                    urlPhoto={CV_LAA}
+                                    onClickCV={() => handleDetails(39)}
+                                    onClickProfile={() => handleDetails(39, 'CV_LAA.png')}
                                     min={min}
                                 />
                                 </div>
