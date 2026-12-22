@@ -26,7 +26,6 @@ import DEV3M from '../imgOrganigrama/DEV3M.jpg';
 import DEV4 from '../imgOrganigrama/DEV4.jpg';
 import CV_ITS4 from '../imgOrganigrama/CV_ITS4.jpg';
 import CV_DC1 from '../imgOrganigrama/CV_DC1.png';
-import LICITACIONES1 from '../imgOrganigrama/LICITACIONES1.jpg';
 import DCOMERCIAL1 from '../imgOrganigrama/DCOMERCIAL1.png';
 import CV_PMO1 from '../imgOrganigrama/CV_PMO1.jpg';
 import CV_PMO4 from '../imgOrganigrama/CV_PMO4.jpg';
@@ -173,12 +172,12 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
 
                     <section className="holding-org__panel holding-org__panel--adm">
                         <div className="org-tree-panel org-tree-panel--finance flex flex-col gap-1 holding-org__panel-inner" style={{ alignItems: 'center', boxSizing: 'border-box', padding: '5px 6px 6px' }}>
-                            <div className="holding-org__headed-slice holding-org__headed-slice--cards-cols-4">
+                            <div className="holding-org__headed-slice holding-org__headed-slice--cards-cols-3">
                                 <div className="childrens-label-title org-tree-panel--finance-title" style={{ backgroundColor: AREA_ADMIN, textAlign: 'center', boxSizing: 'border-box' }}>
                                     Dirección administrativa y finanzas
                                 </div>
                                 <div
-                                    className="org-tree-finance-grid holding-org__finance-grid-4"
+                                    className="org-tree-finance-grid holding-org__finance-grid-3"
                                     style={{ display: 'grid', boxSizing: 'border-box', alignItems: 'start' }}
                                 >
                                 <UserProfileCard
@@ -197,15 +196,6 @@ const DiagramOrgTree = ({ xy: _xy, min }) => {
                                     urlPhoto={conta1}
                                     onClickCV={() => handleDetails(7)}
                                     onClickProfile={() => handleDetails(7, 'conta1.png')}
-                                    min={min}
-                                />
-                                <UserProfileCard
-                                    color={AREA_ADMIN}
-                                    name="Lidia Millán Benítez"
-                                    puesto="Lic. Licitaciones"
-                                    urlPhoto={LICITACIONES1}
-                                    onClickCV={() => handleDetails(26)}
-                                    onClickProfile={() => handleDetails(26, 'LICITACIONES1.jpg')}
                                     min={min}
                                 />
                                 <UserProfileCard
