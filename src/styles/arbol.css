@@ -345,6 +345,13 @@
   row-gap: 12px !important;
 }
 
+.org-tree-panel--finance .org-tree-finance-grid.holding-org__finance-grid-3 {
+  grid-template-columns: repeat(3, 186px) !important;
+  justify-content: center !important;
+  column-gap: 14px !important;
+  row-gap: 14px !important;
+}
+
 .org-tree-panel--finance .org-tree-finance-grid.holding-org__finance-grid-4 {
   grid-template-columns: repeat(4, 186px) !important;
   justify-content: center !important;
@@ -373,6 +380,7 @@
   row-gap: 14px !important;
 }
 
+.org-tree-panel--finance .org-tree-finance-grid.holding-org__finance-grid-3 > *,
 .org-tree-panel--finance .org-tree-finance-grid.holding-org__finance-grid-4 > * {
   min-width: 0;
 }
@@ -990,8 +998,8 @@
 }
 
 .holding-org .org-tree-panel--finance {
-  /* 4×186px + 3×14px gap + padding horizontal */
-  min-width: 808px !important;
+  /* 3×186px + 2×14px gap + padding horizontal */
+  min-width: 622px !important;
   max-width: none;
   overflow-x: visible;
   overflow-y: visible;
@@ -1004,7 +1012,8 @@
   overflow-y: visible;
 }
 
-/* Cuatro columnas dentro del ancho del panel, sin barra horizontal propia */
+/* Tres columnas dentro del ancho del panel, sin barra horizontal propia */
+.holding-org .org-tree-panel--finance .holding-org__finance-grid-3,
 .holding-org .org-tree-panel--finance .holding-org__finance-grid-4 {
   width: 100%;
   max-width: 100%;
