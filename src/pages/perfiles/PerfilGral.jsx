@@ -119,12 +119,14 @@ const PerfilGral = () => {
                         <div className="flex">
                             <div className="w-54 pr-4 sticky top-0" style={{ height: 500 }}>
                                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center' }} className="pb-3">
+                                    {profileImageSrc ? (
                                     <img
-                                        src={profileImageSrc || undefined}
+                                        src={profileImageSrc}
                                         alt={position?.name || 'Perfil'}
                                         className="image-img-profile"
                                         style={{ height: 175, width: 175 }}
                                     />
+                                    ) : null}
                                 </div>
                                 <button
                                     onClick={() => scrollToSection(personalRef, 0)}

@@ -1222,5 +1222,156 @@
     "url": "CV_IK.pdf",
     "position": "",
     "post": "Diseñador grafico" 
+  },
+  {
+    "id": 37,
+    "name": "Paulina Dosta Martinez",
+    "email": "paudosta@icloud.com",
+    "phone": "5546491481",
+    "address": "---",
+    "competencies": [
+      "Implementación de estrategias para la operación de infraestructura carretera.",
+      "Implementación y seguimiento de KPI.",
+      "Implementación de tableros de control.",
+      "Planeación estratégica y financiera.",
+      "Análisis de tráfico y operación.",
+      "Gestión y control presupuestal.",
+      "Optimización de costos operativos.",
+      "Gestión de estándares de desempeño.",
+      "Gestión de sistemas de peaje y telepeaje.",
+      "Supervisión de concesiones carreteras.",
+      "Análisis de información y toma de decisiones.",
+      "Desarrollo de procesos y procedimientos operativos.",
+      "Gestión de proyectos de infraestructura.",
+      "Planeación y ejecución de nuevos proyectos.",
+      "Liderazgo y trabajo en equipo.",
+      "Negociación y comunicación efectiva."
+    ],
+    "profile": [
+      "PMO",
+      "Profesional con amplia experiencia en planeación estratégica, operación y desarrollo de infraestructura carretera, análisis de información, gestión de tráfico, control presupuestal y optimización de operaciones."
+    ],
+    "training": [],
+    "education": [
+      "Certificación en Fundamentos SCRUM — VMEdu, 2023.",
+      "Diplomado en Dirección y Desarrollo de Negocios — ITAM, 2018–2019.",
+      "Programa en Formación Social — XCI USEM, 2024–2025.",
+      "Conocimientos generales en ISO 9001, OHSAS, ISO 14001, Kaizen y 5'S."
+    ],
+    "experience": [
+      "Secretaría de Infraestructura, Comunicaciones y Transportes — Director de Desarrollo Tecnológico / Encargada de la Coordinación de Operaciones, 2025–2026.",
+      "MARHNOS — Subdirector de Operación y Desarrollo de Autopistas / Director de Operaciones MRO Guadalajara-Colima, 2023–2026.",
+      "VISE — Jefe de Operaciones de Concesiones, 2021–2023.",
+      "Hala Ken Consulting — Gerente de Operaciones, 2020–2021.",
+      "Hermes Infraestructura — Gerente de Comercialización de Operación, 2019–2020.",
+      "Circuito Exterior Mexiquense — Gerente de Tráfico y Servicios Carreteros, 2016–2018.",
+      "Ingenieros Civiles Asociados (ICA) — Coordinador Sr. de Planeación Estratégica y Operaciones / Coordinador de Control de Proyectos, 2010–2015."
+    ],
+    "url": "CV_PDM.pdf",
+    "position": "",
+    "post": "PMO"
+  },
+  {
+    "id": 38,
+    "name": "Arturo Jaime Valdez",
+    "email": "arturo.jaimev@gmail.com",
+    "phone": "55 26 99 3812",
+    "address": "---",
+    "competencies": [
+      "Implementación de Sistemas de Gestión de Calidad, Seguridad y Medioambiente.",
+      "Implementación de normas ISO 9001, ISO 14001 e ISO 45001.",
+      "Implementación y desarrollo de KPI.",
+      "Auditorías internas y externas.",
+      "Identificación y gestión de riesgos y oportunidades.",
+      "Planeación estratégica.",
+      "Gestión y administración de proyectos carreteros.",
+      "Gestión de contratos con estándares de desempeño.",
+      "Supervisión de autopistas y plazas de cobro.",
+      "Desarrollo y capacitación de personal.",
+      "Mejora continua de procesos.",
+      "Gestión de sistemas integrados.",
+      "Participación en licitaciones y propuestas comerciales.",
+      "Liderazgo y manejo de equipos de trabajo."
+    ],
+    "profile": [
+      "PMO",
+      "Profesional especializado en la implementación y gestión de sistemas de calidad, seguridad y medioambiente, con amplia experiencia en proyectos de infraestructura carretera, operación, mantenimiento y supervisión de autopistas y plazas de cobro."
+    ],
+    "training": [],
+    "education": [
+      "Auditor Líder ISO 9001:2015 — Bureau Veritas.",
+      "Auditor Líder ISO 14001:2015 — Bureau Veritas.",
+      "Auditor Líder ISO 45001:2018 — Bureau Veritas.",
+      "Agente Capacitador Externo STPS — Constancia JAVA-680525-918-005."
+    ],
+    "experience": [
+      "EGIS Infraestructura — Director de Sistemas de Gestión de Desempeño, 2025–2026.",
+      "EGIS — Director LATAM de Calidad, Seguridad y Medioambiente, 2021–2025.",
+      "EGIS — Director de Calidad, Seguridad y Medioambiente, 2017–2021.",
+      "EGIS — Director de Proyecto, Libramiento Celaya, 2014–2017.",
+      "OCACSA — Gerente de Calidad, 2009–2014.",
+      "EFTEC — Coordinador de Sistema de Gestión de Calidad, 2008–2009.",
+      "Coca-Cola — Coordinador de Sistema de Gestión de Calidad, 2000–2008.",
+      "BASF — Analista de Calidad / Control de Calidad, 1992–2000."
+    ],
+    "url": "CV_AJV.pdf",
+    "position": "",
+    "post": "PMO"
+  },
+  {
+    "id": 39,
+    "name": "Lorenzo Achotla Antúnez",
+    "email": "lachotla@hotmail.com",
+    "phone": "777 262 2012",
+    "address": "Cuernavaca, Morelos",
+    "competencies": [
+      "Implementación de Sistemas de Gestión Integrados.",
+      "Implementación de normas ISO 9001, ISO 14001, ISO 45001 e ISO 22000.",
+      "Implementación y desarrollo de KPI.",
+      "Gestión de contratos con estándares de desempeño.",
+      "Auditorías internas y de certificación.",
+      "Gestión de riesgos.",
+      "Control estadístico de procesos.",
+      "Mejora continua.",
+      "Metodologías de resolución de problemas.",
+      "Investigación de accidentes e incidentes.",
+      "Gestión de presupuestos.",
+      "Gestión de proyectos de infraestructura carretera.",
+      "Capacitación y desarrollo de personal.",
+      "Liderazgo y coordinación de equipos.",
+      "Gestión de procesos críticos."
+    ],
+    "profile": [
+      "PMO",
+      "Profesional especializado en la implementación y gestión de sistemas de calidad, seguridad y medioambiente, con amplia experiencia en proyectos de infraestructura carretera, operación, mantenimiento y supervisión de autopistas y plazas de cobro."
+    ],
+    "training": [],
+    "education": [
+      "Auditor Líder ISO 14001:2015 — SGS Academy.",
+      "Auditor Líder ISO 9001:2015 — Bureau Veritas.",
+      "ISO 22000:2008.",
+      "PASS 220.",
+      "ISO 19011.",
+      "Control Estadístico de Procesos.",
+      "Primeros Auxilios.",
+      "Investigación de Accidentes.",
+      "Brigadas contra Incendio y Evacuación.",
+      "Manejo de Crisis.",
+      "Liderazgo.",
+      "Lean Manufacturing.",
+      "Negociación."
+    ],
+    "experience": [
+      "EGIS Infraestructura — Gerente de Calidad, Ambiente y Seguridad, 2018–2025.",
+      "Operación y Conservación de Autopistas Concesionadas — Gerente de Calidad, Ambiente y Seguridad, 2013–2018.",
+      "Coca-Cola FEMSA — Gerente de Procesos Críticos, 2008–2013.",
+      "Servicios Integrales de los Ángeles — Jefe de Manufactura y Logística, 2006–2008.",
+      "Servicios Integrales de los Ángeles — Coordinador de Calidad, 2004–2006.",
+      "CIMSA Coca-Cola — Jefe de Jarabes, 2002–2004.",
+      "CIMSA Coca-Cola — Supervisor de Control de Procesos, 2000–2002."
+    ],
+    "url": "CV_LAA.pdf",
+    "position": "",
+    "post": "PMO"
   }
 ]

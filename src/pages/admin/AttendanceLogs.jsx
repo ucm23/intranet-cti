@@ -267,13 +267,8 @@ const exportChecksToExcel = async ({ data = [], users = [], }) => {
             const rowNumber = headerRowNumber + 1 + index;
             const row = worksheet.getRow(rowNumber);
 
-            const checkDate = item?.check_date
-                ? new Date(item.check_date)
-                : null;
-
-            const checkTime = item?.check_time
-                ? new Date(item.check_time)
-                : null;
+            // const checkDate = item?.check_date  ? new Date(item.check_date)  : null
+            // const checkTime = item?.check_time  ? new Date(item.check_time) : null;
 
             const user = users.find(user => user?.value == item?.user_id);
 
@@ -678,11 +673,8 @@ const AttendanceLogs = () => {
                     </div>
 
                     <div className="flex bg-surface-container-lowest flex-col h-full">
-
                         <div className="px-6 py-4 border-b border-outline-variant/30 flex items-center justify-between bg-surface-container-low/30 flex-shrink-0">
-
                             <div className="inline-flex h-11 w-auto items-center justify-center rounded-sm bg-slate-200 p-1">
-
                                 <button
                                     onClick={() =>
                                         setSelectedFilter(0)
